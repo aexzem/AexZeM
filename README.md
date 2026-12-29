@@ -23,19 +23,19 @@
   <strong>Creating things has always been fun for me. Now, I'm just sharing the journey.</strong>
 </blockquote>
 
-### 🎭 Artist • 💻 Developer • 📝 Writer
+### Artist • Developer • Writer
 
 ---
 
-### 🧠 Current Interests
+### Current Interests
 
-* 🔗 **Connecting different fields:** Trying to connect different fields and building unique concepts out of them.
+* 🔗 **Connecting different fields:** Trying to connect different fields and building unique concepts out of them. (>.> with high hopes!)
 * 🔎 **Problem Solving:** Spotting a missing piece/bug in a system and building my own way to solve it.
 * 🌀 **Exploratory Learning:** Wandering around unfamiliar tech, learning on the fly, and messing around with new concepts.
 * 🤖 **Node.js & Apps:** Building custom apps, back-end logic, and developing custom server tools or security guards.
-* ⚙️ **APIs & Automation:** Playing around with APIs and automation tools to make things work seamlessly.
+* ⚙️ **APIs & Automation:** Playing around with APIs and automation tools to make things work seamlessly. 
 
-**Currently Working On:** Minecraft Mod 
+**Currently Working On:** 
  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aexzem/aexzem/pacman-output/breakout-contribution-graph-dark.svg" />
